@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.rds binary
+03_Analysis/results/* linguist-generated=true
+03_Analysis/figures/* linguist-generated=true

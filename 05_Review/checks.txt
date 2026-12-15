@@ -1,0 +1,54 @@
+Rscript --vanilla ../05_Review/independent_check.R
+All values are probabilities. Costs are in units of KRW 10,000.
+
+Budget 600. 140 integer reading counts and 801 ICC values.
+           rule m n_per_arm spent  P_at_020     min_P  grid_loss    ceiling
+        nominal 5        20   600 0.6320239 0.3009244 0.06350035 0.06350035
+ minimax_regret 5        20   600 0.6320239 0.3009244 0.06350035 0.06350035
+  maximin_power 1        27   594 0.3644247 0.3644247 0.40964494 0.40964494
+Grid loss and ceiling bracket the maximum power loss over the interval.
+Smallest competing grid loss at another m is 0.07539539.
+Largest absolute disagreement with chi-square quadrature 8.97e-13
+
+Budget 1200. 290 integer reading counts and 801 ICC values.
+           rule m n_per_arm spent  P_at_020     min_P  grid_loss    ceiling
+        nominal 5        40  1200 0.9085789 0.5396459 0.09446450 0.09446450
+ minimax_regret 3        46  1196 0.8740967 0.5934326 0.05577241 0.05619428
+  maximin_power 1        54  1188 0.6341104 0.6341104 0.34012354 0.34012354
+Grid loss and ceiling bracket the maximum power loss over the interval.
+Smallest competing grid loss at another m is 0.07608912.
+Largest absolute disagreement with chi-square quadrature 9.23e-13
+
+Lowest cost for at least 80% power at ICC 0.20
+  n m cost      power
+ 26 7  884 0.80527832
+
+Null rejection probabilities at budget 600 and ICC 0.20
+  m n_per_arm all_readings unit_means
+  1        27  0.050000000       0.05
+  2        25  0.073815549       0.05
+  5        20  0.145051010       0.05
+ 10        15  0.243676862       0.05
+ 20        10  0.375069754       0.05
+ 40         6  0.515473952       0.05
+
+All independent checks passed.
+Rscript --vanilla ../05_Review/cross_check_tables.R
+Table 5, budget 600. All six rules checked. Maximin RE m = 4, minimum RE 0.81846154.
+Table 5, budget 1200. All six rules checked. Maximin RE m = 4, minimum RE 0.81846154.
+Budget 599. Nominal m = 6, minimax-regret m = 4. Both allocations verified.
+Budget 600. Nominal m = 5, minimax-regret m = 5. Both allocations verified.
+Budget 608. Nominal m = 6, minimax-regret m = 5. Both allocations verified.
+Budget 1200. Nominal m = 5, minimax-regret m = 3. Both allocations verified.
+144 scenarios. All three decisions match. Maximum error 9.27e-10.
+486 pilot settings. All 2916 choice weights checked. Maximum error 8.28e-10.
+486 historical ICC gap bounds. Maximum error 7.8e-10.
+342 Gaussian rows, including 108 REML rows. Maximum formula error 8.67e-10.
+All 684 rejection rates passed. Largest discrepancy 2.955 Monte Carlo SEs.
+Independent table checks passed.
+Rscript --vanilla ../05_Review/raw_pilot_check.R
+100000 complete historical pilots, seed 320708. Values are probabilities.
+Quantity                        Exact   Simulated       MC SE  Check
+Negative raw ICC           0.19545244  0.19725000  0.00125834   PASS
+Choose five readings       0.39682508  0.39494000  0.00154584   PASS
+Expected current power     0.61268155  0.61267110  0.00006573   PASS

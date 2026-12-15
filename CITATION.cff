@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the paper and accompanying R analysis if you use this work."
+type: software
+title: "How Many Readings per Independent Unit?"
+authors:
+  - family-names: "Jeong"
+    given-names: "Minho"
+    affiliation: "Inha University"
+abstract: "R analysis of repeated measurements, statistical power and minimax regret under a fixed budget and uncertain intraclass correlation."
+repository-code: "https://github.com/jmh0106/optimal-replication-design"
+url: "https://github.com/jmh0106/optimal-replication-design"
+keywords:
+  - "experimental design"
+  - "statistical power"
+  - "minimax regret"
+  - "biostatistics"
+preferred-citation:
+  type: report
+  title: "How Many Readings per Independent Unit?"
+  authors:
+    - family-names: "Jeong"
+      given-names: "Minho"
+  institution:
+    name: "Inha University"
+  year: 2026
+  url: "https://github.com/jmh0106/optimal-replication-design/blob/main/04_Manuscript/BTE3207_Replication.pdf"

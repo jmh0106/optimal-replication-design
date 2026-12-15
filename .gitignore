@@ -1,0 +1,25 @@
+# Local analysis state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Rprofile
+Rplots.pdf
+*.Rcheck/
+renv/library/
+renv/staging/
+
+# Local authoring files
+*.docx
+*.doc
+~$*
+*.tmp
+*.log
+*.zip
+*.tar.gz
+.DS_Store
+.env
+.env.*
+.vscode/
+.idea/
