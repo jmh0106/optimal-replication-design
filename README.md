@@ -89,3 +89,7 @@ All observations are simulated. Costs are illustrative. A different budget, ICC 
 | Which output supports each table | [Analysis and file index](03_Analysis/README.md) |
 | How the calculations were checked independently | [Verification scripts and output](05_Review/README.md) |
 | Background and attribution | [References](01_Literature/references.csv) and [citation](CITATION.cff) |
+
+## Generative AI Usage
+
+본 연구의 주제 선정과 연구 방향 설정, 주요 분석 결과에 대한 검토 및 보고서 구성 방향은 제가 주도하였습니다. 연구 수행 과정에서 선행연구 조사, R 기반 Simulation 설계 및 구현, 통계적 해석과 영문 보고서 작성에 생성형 AI를 활용하였습니다.
